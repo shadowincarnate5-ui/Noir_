@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Noir Coffee — Premium single-origin coffee. Where darkness meets the perfect roast.">
+    <title>Noir Coffee | Premium Single-Origin Coffee</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">Noir<span>.</span></a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="nav-menu" id="navMenu">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#visit" class="nav-link">Visit</a>
+                <a href="#contact" class="nav-link nav-cta">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-image">
+            <img src="https://images.unsplash.com/photo-1497935586351-b67a49e012bf?w=1920&q=80" alt="Roasted coffee beans in a dark roaster" loading="eager">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-label">Est. 2024</p>
+            <h1 class="hero-title">Noir Coffee</h1>
+            <p class="hero-desc">Where darkness meets the perfect roast. Premium single-origin coffee, crafted with intention.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#visit" class="btn btn-secondary">Find Us</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"><div class="wheel"></div></div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-text">
+                    <span class="section-label">Our Story</span>
+                    <h2 class="section-title">Coffee is an art form</h2>
+                    <p class="about-p">At Noir, we believe great coffee begins long before the first pour. We partner directly with farmers across Ethiopia, Colombia, and Guatemala to source beans that tell a story.</p>
+                    <p class="about-p muted">Every cup is a journey — from sun-drenched highlands to your hands. Our roasters bring out the subtle notes that make each origin unique.</p>
+                    <div class="about-stats">
+                        <div class="stat"><div class="stat-num">12+</div><div class="stat-label">Single Origins</div></div>
+                        <div class="stat-divider"></div>
+                        <div class="stat"><div class="stat-num">4</div><div class="stat-label">Partner Farms</div></div>
+                        <div class="stat-divider"></div>
+                        <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Ethically Sourced</div></div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="about-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1447933601403-0c6688de566e?w=800&q=80" alt="Premium coffee beans spilling from a dark bowl" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="menu section section-alt" id="menu">
+        <div class="container narrow">
+            <div class="section-header">
+                <span class="section-label">What We Serve</span>
+                <h2 class="section-title">The Menu</h2>
+            </div>
+            <div class="menu-hero">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1200&q=80" alt="Two cups of cappuccino with latte art on dark wood" loading="lazy">
+            </div>
+            <div class="menu-group">
+                <h3 class="menu-category">Coffee</h3>
+                <div class="menu-grid">
+                    <div class="menu-item"><div><h4>Espresso</h4><p>Double shot, rich & bold</p></div><span>$3.50</span></div>
+                    <div class="menu-item"><div><h4>Americano</h4><p>Espresso + hot water</p></div><span>$4.00</span></div>
+                    <div class="menu-item"><div><h4>Cappuccino</h4><p>Equal parts espresso, milk & foam</p></div><span>$4.50</span></div>
+                    <div class="menu-item"><div><h4>Latte</h4><p>Espresso with steamed milk</p></div><span>$4.75</span></div>
+                    <div class="menu-item"><div><h4>Flat White</h4><p>Double ristretto, velvety microfoam</p></div><span>$4.75</span></div>
+                    <div class="menu-item"><div><h4>Pour Over</h4><p>Single origin, hand-crafted</p></div><span>$5.50</span></div>
+                </div>
+            </div>
+            <div class="menu-group">
+                <h3 class="menu-category">Noir Specials</h3>
+                <div class="menu-grid">
+                    <div class="menu-item"><div><h4>Noir Mocha</h4><p>Dark chocolate, espresso, oat milk</p></div><span>$5.75</span></div>
+                    <div class="menu-item"><div><h4>Midnight Brew</h4><p>Cold brew, vanilla, charcoal</p></div><span>$6.00</span></div>
+                    <div class="menu-item"><div><h4>Velvet Cortado</h4><p>Equal espresso & milk, cinnamon</p></div><span>$5.00</span></div>
+                    <div class="menu-item"><div><h4>Cardamom Rose Latte</h4><p>House blend, floral notes</p></div><span>$5.50</span></div>
+                </div>
+            </div>
+            <div class="menu-group">
+                <h3 class="menu-category">Pastries</h3>
+                <div class="menu-grid menu-grid-pastry">
+                    <div class="menu-item"><div><h4>Almond Croissant</h4><p>Buttery, flaky, house-made</p></div><span>$4.25</span></div>
+                    <div class="menu-item"><div><h4>Dark Chocolate Brownie</h4><p>Fudgy, sea salt, espresso</p></div><span>$3.75</span></div>
+                    <div class="menu-item"><div><h4>Cinnamon Roll</h4><p>Warm, glazed, pecan topping</p></div><span>$4.50</span></div>
+                    <div class="menu-item"><div><h4>Lemon Poppy Scone</h4><p>Bright, crumbly, clotted cream</p></div><span>$3.50</span></div>
+                </div>
+                <div class="pastry-img">
+                    <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=800&q=80" alt="Gourmet croissant on dark wood" loading="lazy">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visit -->
+    <section class="visit section" id="visit">
+        <div class="container">
+            <div class="visit-grid">
+                <div class="visit-text">
+                    <span class="section-label">Location</span>
+                    <h2 class="section-title">Come find us</h2>
+                    <p class="visit-desc">Our space is designed for slow mornings, deep conversations, and the quiet ritual of a perfect cup.</p>
+                    <div class="visit-info">
+                        <div class="info-row">
+                            <div class="info-icon"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg></div>
+                            <div><h4>Address</h4><p>42 Obsidian Street<br>Brooklyn, NY 11201</p></div>
+                        </div>
+                        <div class="info-row">
+                            <div class="info-icon"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg></div>
+                            <div><h4>Hours</h4><p>Mon — Fri: 7am — 7pm<br>Sat — Sun: 8am — 8pm</p></div>
+                        </div>
+                        <div class="info-row">
+                            <div class="info-icon"><svg fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg></div>
+                            <div><h4>Phone</h4><p>(555) 234-5678</p></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="visit-visual">
+                    <div class="visit-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&q=80" alt="Modern dark coffee shop interior with wood counter" loading="lazy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact section section-alt" id="contact">
+        <div class="container narrow">
+            <div class="section-header">
+                <span class="section-label">Stay in Touch</span>
+                <h2 class="section-title">Join the Noir community</h2>
+                <p class="section-sub">Get updates on new roasts, seasonal drinks, and events. No spam, just coffee.</p>
+            </div>
+            <div class="contact-img">
+                <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=800&q=80" alt="Latte art in a cup on wooden board" loading="lazy">
+            </div>
+            <form class="newsletter" id="newsletterForm">
+                <input type="email" placeholder="your@email.com" required>
+                <button type="submit">Subscribe</button>
+            </form>
+            <div class="socials">
+                <a href="#" aria-label="Twitter"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.798-1.574 2.165-2.724-.951.564-2.005.974-3.127 1.195-.897-.957-2.178-1.555-3.594-1.555-3.179 0-5.515 2.966-4.797 6.045-4.091-.205-7.719-2.165-10.148-5.144-1.29 2.213-.669 5.108 1.523 6.574-.806-.026-1.566-.247-2.229-.616-.054 2.281 1.581 4.415 3.949 4.89-.693.188-1.452.232-2.224.084.626 1.956 2.444 3.379 4.6 3.419-2.07 1.623-4.678 2.348-7.29 2.04 2.179 1.397 4.768 2.212 7.548 2.212 9.142 0 14.307-7.721 13.995-14.646.962-.695 1.797-1.562 2.457-2.549z"/></svg></a>
+                <a href="#" aria-label="Instagram"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg></a>
+                <a href="#" aria-label="LinkedIn"><svg fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2024 Noir Coffee. All rights reserved.</p>
+                <p>Brewed with intention.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
